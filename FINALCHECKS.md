@@ -1,5 +1,5 @@
 ## Accesibility and Semantics (100)
-- 95+ PageSpeed/Lighthouse score. 
+- 95+ PageSpeed/Lighthouse score. X
 - No W3C validation errors. X
 - Semantic markup used throughout including ARIA labels and proper landmark elements.
 ## Responsive Design (100)

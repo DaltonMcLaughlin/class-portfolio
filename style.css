@@ -416,6 +416,12 @@ main > section:first-child {
     margin: 0.25rem 0.75rem;
 }
 
+#contact .linkedin-logo {
+    width: 100px;
+    height: auto;
+    vertical-align: -4px;
+}
+
 /* Links to email and social profiles in the contact area. */
 #contact a {
     color: var(--primary-text);
