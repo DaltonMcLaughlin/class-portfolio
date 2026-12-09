@@ -8,7 +8,7 @@
 - Will be checked on desktop and mobile platforms. X
 ## Content (200)
 - Avoid spelling and grammar errors. X
-- (2) detailed project case studies with process documentation and graphics/figures.
+- (2) detailed project case studies with process documentation and graphics/figures. X
 - Readable/scannable text (good use of concise paragraphs and lists). X
 ## Deployment (100)
 - Custom Netlify subdomain. X

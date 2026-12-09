@@ -20,7 +20,7 @@ At Edward Rose & Sons, I worked as a part of a large IT team, doing everything f
 
 ### Culver's Restaurant — Summer 2024
 
-While working at Culver's, I learned customer skills, as well as working under pressure with strict deadlines.
+While working at Culver's, I learned customer skills, as well as working under pressure with strict deadlines. I was expected to maintain a high level of customer satisfaction while working efficiently under time constraints.
 
 ## Technical Skills
 
