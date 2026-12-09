@@ -280,36 +280,27 @@ main > section:first-child {
     color: var(--accent-color);
 }
 
-/* Keep company logos aligned at a consistent height. */
-.company-logo {
-    width: auto;
-    height: 2.5rem;
-    max-width: min(13rem, 80vw);
-    object-fit: contain;
-    vertical-align: middle;
-}
-
-/* Enlarge the Edward Rose and Culver's logos. */
-.company-logo--edward-rose,
-.company-logo--culvers {
-    height: 5rem;
-}
-
-/* Enlarge and invert the Multimatic logo for dark backgrounds. */
-.company-logo--multimatic {
-    height: 5rem;
-    filter: brightness(0) invert(1);
-}
-
-/* Keep the original Multimatic logo colors in light mode. */
-:root:has(#theme-toggle:checked) .company-logo--multimatic {
-    filter: none;
-}
-
 /* The description paragraph within each job entry. */
 #work-experience article p {
     margin-top: 0.5rem;
     line-height: 1.7;
+}
+
+/* Show each work flowchart in the version with contrast for the active theme. */
+.work-flowchart {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 0.75rem;
+}
+
+.work-flowchart--light,
+:root:has(#theme-toggle:checked) .work-flowchart--dark {
+    display: none;
+}
+
+:root:has(#theme-toggle:checked) .work-flowchart--light {
+    display: block;
 }
 
 /* At 600px, expand Work Experience, section spacing, and hero sizing. */
